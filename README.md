@@ -1,5 +1,7 @@
 # ClassWatt — Smart Classroom Energy Coach
 
+**Website (Lovable):** https://classwatt-idea-to-insight.lovable.app
+
 Data Science Practical Project (RP09) · Year 2 · First Semester 1448 AH
 
 **Data question:** Is the number of AC hours in a classroom associated with its daily electricity use (kWh), and does this relationship still hold on days with similar outside temperature?
